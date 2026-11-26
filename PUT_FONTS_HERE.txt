@@ -1,0 +1,6 @@
+Drop your font files in this folder and the app embeds them automatically:
+
+  Cyber Horiz  -> any file whose name contains "cyber" and "horiz"  (.ttf .otf .woff .woff2)
+  Boldonse     -> any file whose name contains "boldonse"           (optional, it is also loaded from Google Fonts)
+
+Without Cyber Horiz the titles fall back to Orbitron.
